@@ -13,6 +13,7 @@ export default function MenuHero() {
       <img
         src={restaurant.coverImage}
         alt="An elegant dining experience at MISK"
+        fetchPriority="high"
         className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
       />
 
