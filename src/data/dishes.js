@@ -7,7 +7,7 @@ export const dishes = [
     description:
       "Creamy burrata, seasonal tomatoes, fresh basil and aged balsamic.",
     price: 16,
-    image: "/public/starters/burrata-tomatoes.jpg",
+    image: "/starters/burrata-tomatoes.jpg",
     tags: ["Vegetarian", "Chef's Choice"],
     allergens: ["Milk"],
     prepTime: 10,
@@ -23,7 +23,7 @@ export const dishes = [
     description:
       "Toasted sourdough topped with ripe tomatoes, fresh basil and extra virgin olive oil.",
     price: 11,
-    image: "/public/starters/tomato-bruschetta.jpg",
+    image: "/starters/tomato-bruschetta.jpg",
     tags: ["Vegetarian"],
     allergens: ["Gluten"],
     prepTime: 8,
@@ -39,7 +39,7 @@ export const dishes = [
     description:
       "Golden risotto bites filled with cheese, finished with truffle cream and parmesan.",
     price: 14,
-    image: "/public/starters/truffle-arancini.jpg",
+    image: "/starters/truffle-arancini.jpg",
     tags: ["Vegetarian", "Chef's Choice"],
     allergens: ["Milk", "Gluten", "Eggs"],
     prepTime: 12,
@@ -55,7 +55,7 @@ export const dishes = [
     description:
       "Lightly fried calamari served with lemon wedges and a creamy garlic aioli.",
     price: 15,
-    image: "/public/starters/crispy-calamari.jpg",
+    image: "/starters/crispy-calamari.jpg",
     tags: ["Seafood"],
     allergens: ["Molluscs", "Eggs", "Gluten"],
     prepTime: 12,
@@ -71,7 +71,7 @@ export const dishes = [
     description:
       "Juicy shrimp sautéed in garlic butter with fresh parsley and a hint of lemon.",
     price: 17,
-    image: "/public/starters/garlic-butter-shrimp.jpg",
+    image: "/starters/garlic-butter-shrimp.jpg",
     tags: ["Seafood"],
     allergens: ["Crustaceans", "Milk"],
     prepTime: 15,
@@ -88,7 +88,7 @@ export const dishes = [
     description:
       "Sweet grilled peaches, creamy burrata, fresh arugula and a delicate honey dressing.",
     price: 16,
-    image: "/public/salads/peach-burrata-salad.jpg",
+    image: "/salads/peach-burrata-salad.jpg",
     tags: ["Vegetarian", "Chef's Choice"],
     allergens: ["Milk"],
     prepTime: 10,
@@ -104,7 +104,7 @@ export const dishes = [
     description:
       "Slow-roasted beetroot with goat cheese, toasted walnuts and a light citrus dressing.",
     price: 13,
-    image: "/public/salads/beetroot-salad.jpg",
+    image: "/salads/beetroot-salad.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk", "Tree Nuts"],
     prepTime: 10,
@@ -120,7 +120,7 @@ export const dishes = [
     description:
       "Grilled chicken breast, crisp romaine lettuce, parmesan and house-made Caesar dressing.",
     price: 15,
-    image: "/public/salads/chicken-caesar-salad.jpg",
+    image: "/salads/chicken-caesar-salad.jpg",
     tags: ["Popular"],
     allergens: ["Milk", "Eggs", "Fish", "Gluten"],
     prepTime: 12,
@@ -136,7 +136,7 @@ export const dishes = [
     description:
       "Ripe tomatoes, cucumber, Kalamata olives, feta cheese and oregano dressing.",
     price: 13,
-    image: "/public/salads/greek-salad.jpg",
+    image: "/salads/greek-salad.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk"],
     prepTime: 8,
@@ -152,7 +152,7 @@ export const dishes = [
     description:
       "Grilled shrimp, ripe avocado, mixed greens and a refreshing lemon dressing.",
     price: 18,
-    image: "/public/salads/shrimp-avocado-salad.jpg",
+    image: "/salads/shrimp-avocado-salad.jpg",
     tags: ["Seafood"],
     allergens: ["Crustaceans"],
     prepTime: 12,
@@ -169,7 +169,7 @@ export const dishes = [
     description:
       "A velvety blend of wild mushrooms, fresh herbs and cream, finished with a drizzle of truffle oil.",
     price: 12,
-    image: "/public/soups/mushroom-soup.jpg",
+    image: "/soups/mushroom-soup.jpg",
     tags: ["Vegetarian", "Chef's Choice"],
     allergens: ["Milk"],
     prepTime: 15,
@@ -185,7 +185,7 @@ export const dishes = [
     description:
       "Slow-roasted tomatoes blended with fresh basil, garlic and a touch of cream.",
     price: 10,
-    image: "/public/soups/tomato-soup.jpg",
+    image: "/soups/tomato-soup.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk"],
     prepTime: 12,
@@ -201,7 +201,7 @@ export const dishes = [
     description:
       "Silky roasted pumpkin soup with warm spices, toasted pumpkin seeds and cream.",
     price: 11,
-    image: "/public/soups/pumpkin-soup.jpg",
+    image: "/soups/pumpkin-soup.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk"],
     prepTime: 12,
@@ -217,7 +217,7 @@ export const dishes = [
     description:
       "Caramelized onions in a rich savory broth, topped with toasted bread and melted cheese.",
     price: 13,
-    image: "/public/soups/french-onion-soup.jpg",
+    image: "/soups/french-onion-soup.jpg",
     tags: ["Chef's Choice"],
     allergens: ["Milk", "Gluten"],
     prepTime: 18,
@@ -233,7 +233,7 @@ export const dishes = [
     description:
       "A rich and creamy seafood bisque with delicate shellfish flavors and fresh herbs.",
     price: 16,
-    image: "/public/soups/seafood-bisque.jpg",
+    image: "/soups/seafood-bisque.jpg",
     tags: ["Seafood"],
     allergens: ["Crustaceans", "Milk"],
     prepTime: 18,
@@ -251,7 +251,7 @@ export const dishes = [
     description:
       "Tender beef filet served with creamy mashed potatoes, seasonal vegetables and red wine jus.",
     price: 32,
-    image: "/public/main-courses/filet-mignon.jpg",
+    image: "/main-courses/filet-mignon.jpg",
     tags: ["Chef's Choice"],
     allergens: ["Milk"],
     prepTime: 25,
@@ -267,7 +267,7 @@ export const dishes = [
     description:
       "Perfectly seared salmon with roasted asparagus, lemon butter sauce and fresh herbs.",
     price: 26,
-    image: "/public/main-courses/pan-seared-salmon.jpg",
+    image: "/main-courses/pan-seared-salmon.jpg",
     tags: ["Seafood", "Popular"],
     allergens: ["Fish", "Milk"],
     prepTime: 20,
@@ -283,7 +283,7 @@ export const dishes = [
     description:
       "Oven-roasted chicken breast with fragrant herbs, golden potatoes and a light garlic sauce.",
     price: 22,
-    image: "/public/main-courses/roasted-chicken-breast.jpg",
+    image: "/main-courses/roasted-chicken-breast.jpg",
     tags: ["Chef's Choice"],
     allergens: ["Milk"],
     prepTime: 25,
@@ -299,7 +299,7 @@ export const dishes = [
     description:
       "Pan-seared duck breast with a delicate orange glaze, roasted vegetables and aromatic herbs.",
     price: 29,
-    image: "/public/main-courses/duck-breast.jpg",
+    image: "/main-courses/duck-breast.jpg",
     tags: ["Chef's Choice"],
     allergens: [],
     prepTime: 28,
@@ -315,7 +315,7 @@ export const dishes = [
     description:
       "Slow-cooked beef ribs in a rich red wine sauce, served with silky potato purée.",
     price: 30,
-    image: "/public/main-courses/braised-beef-short-ribs.jpg",
+    image: "/main-courses/braised-beef-short-ribs.jpg",
     tags: ["Chef's Choice"],
     allergens: ["Milk", "Celery", "Sulphites"],
     prepTime: 30,
@@ -332,7 +332,7 @@ export const dishes = [
     description:
       "Fresh tagliatelle tossed in a delicate truffle cream sauce with parmesan and herbs.",
     price: 21,
-    image: "/public/pasta-risotto/truffle-pasta.jpg",
+    image: "/pasta-risotto/truffle-pasta.jpg",
     tags: ["Vegetarian", "Chef's Choice"],
     allergens: ["Milk", "Gluten", "Eggs"],
     prepTime: 18,
@@ -348,7 +348,7 @@ export const dishes = [
     description:
       "Delicate lobster-filled ravioli with a silky butter sauce, cherry tomatoes and fresh basil.",
     price: 27,
-    image: "/public/pasta-risotto/lobster-ravioli.jpg",
+    image: "/pasta-risotto/lobster-ravioli.jpg",
     tags: ["Seafood", "Chef's Choice"],
     allergens: ["Crustaceans", "Milk", "Gluten", "Eggs"],
     prepTime: 22,
@@ -364,7 +364,7 @@ export const dishes = [
     description:
       "Linguine with fresh seafood, garlic, cherry tomatoes, parsley and extra virgin olive oil.",
     price: 24,
-    image: "/public/pasta-risotto/seafood-linguine.jpg",
+    image: "/pasta-risotto/seafood-linguine.jpg",
     tags: ["Seafood", "Popular"],
     allergens: ["Crustaceans", "Molluscs", "Gluten"],
     prepTime: 20,
@@ -380,7 +380,7 @@ export const dishes = [
     description:
       "Slow-stirred arborio rice with wild mushrooms, parmesan and a touch of fresh thyme.",
     price: 19,
-    image: "/public/pasta-risotto/mushroom-risotto.jpg",
+    image: "/pasta-risotto/mushroom-risotto.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk"],
     prepTime: 25,
@@ -396,7 +396,7 @@ export const dishes = [
     description:
       "Wide ribbons of fresh pasta with slow-braised beef ragù, parmesan and aromatic herbs.",
     price: 23,
-    image: "/public/pasta-risotto/pappardelle-ragu.jpg",
+    image: "/pasta-risotto/pappardelle-ragu.jpg",
     tags: ["Chef's Choice"],
     allergens: ["Milk", "Gluten", "Eggs", "Celery"],
     prepTime: 22,
@@ -413,7 +413,7 @@ export const dishes = [
     description:
       "Tender lamb chops grilled with rosemary, garlic and olive oil, served with seasonal sides.",
     price: 31,
-    image: "/public/grills/grilled-lamb-chops.jpg",
+    image: "/grills/grilled-lamb-chops.jpg",
     tags: ["Chef's Choice", "Popular"],
     allergens: [],
     prepTime: 25,
@@ -429,7 +429,7 @@ export const dishes = [
     description:
       "Juicy ribeye steak grilled to perfection with herb butter and roasted potatoes.",
     price: 34,
-    image: "/public/grills/ribeye-steak.jpg",
+    image: "/grills/ribeye-steak.jpg",
     tags: ["Chef's Choice"],
     allergens: ["Milk"],
     prepTime: 25,
@@ -445,7 +445,7 @@ export const dishes = [
     description:
       "Large king prawns grilled with garlic butter, lemon and fresh parsley.",
     price: 28,
-    image: "/public/grills/grilled-prawns.jpg",
+    image: "/grills/grilled-prawns.jpg",
     tags: ["Seafood"],
     allergens: ["Crustaceans", "Milk"],
     prepTime: 18,
@@ -461,7 +461,7 @@ export const dishes = [
     description:
       "Marinated chicken skewers grilled with Mediterranean herbs and served with a refreshing dip.",
     price: 22,
-    image: "/public/grills/chicken-skewers.jpg",
+    image: "/grills/chicken-skewers.jpg",
     tags: ["Popular"],
     allergens: ["Milk"],
     prepTime: 20,
@@ -477,7 +477,7 @@ export const dishes = [
     description:
       "A colorful selection of grilled seasonal vegetables finished with olive oil and fresh herbs.",
     price: 17,
-    image: "/public/grills/grilled-vegetables.jpg",
+    image: "/grills/grilled-vegetables.jpg",
     tags: ["Vegetarian", "Vegan"],
     allergens: [],
     prepTime: 15,
@@ -494,7 +494,7 @@ export const dishes = [
     description:
       "Layers of espresso-soaked ladyfingers and mascarpone cream, finished with cocoa powder.",
     price: 12,
-    image: "/public/desserts/tiramisu.jpg",
+    image: "/desserts/tiramisu.jpg",
     tags: ["Popular", "Chef's Choice"],
     allergens: ["Milk", "Eggs", "Gluten"],
     prepTime: 5,
@@ -510,7 +510,7 @@ export const dishes = [
     description:
       "Warm chocolate cake with a molten center, served with vanilla ice cream.",
     price: 13,
-    image: "/public/desserts/chocolate-lava-cake.jpg",
+    image: "/desserts/chocolate-lava-cake.jpg",
     tags: ["Popular"],
     allergens: ["Milk", "Eggs", "Gluten"],
     prepTime: 12,
@@ -526,7 +526,7 @@ export const dishes = [
     description:
       "Silky vanilla panna cotta served with seasonal berries and a delicate fruit coulis.",
     price: 11,
-    image: "/public/desserts/panna-cotta.jpg",
+    image: "/desserts/panna-cotta.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk"],
     prepTime: 5,
@@ -542,7 +542,7 @@ export const dishes = [
     description:
       "Rich and creamy baked cheesecake with a buttery biscuit base and berry sauce.",
     price: 12,
-    image: "/public/desserts/new-york-cheesecake.jpg",
+    image: "/desserts/new-york-cheesecake.jpg",
     tags: ["Popular"],
     allergens: ["Milk", "Eggs", "Gluten"],
     prepTime: 5,
@@ -558,7 +558,7 @@ export const dishes = [
     description:
       "Buttery pastry filled with tangy lemon cream and topped with toasted meringue.",
     price: 11,
-    image: "/public/desserts/lemon-tart.jpg",
+    image: "/desserts/lemon-tart.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk", "Eggs", "Gluten"],
     prepTime: 5,
@@ -576,7 +576,7 @@ export const dishes = [
     description:
       "Fresh strawberries, lemon juice and mint blended into a refreshing chilled drink.",
     price: 8,
-    image: "/public/drinks/strawberry-lemonade.jpg",
+    image: "/drinks/strawberry-lemonade.jpg",
     tags: ["Refreshing"],
     allergens: [],
     prepTime: 5,
@@ -592,7 +592,7 @@ export const dishes = [
     description:
       "Chilled black tea infused with tropical passion fruit and a hint of citrus.",
     price: 7,
-    image: "/public/drinks/passion-fruit-iced-tea.jpg",
+    image: "/drinks/passion-fruit-iced-tea.jpg",
     tags: ["Refreshing"],
     allergens: [],
     prepTime: 5,
@@ -608,7 +608,7 @@ export const dishes = [
     description:
       "A smooth blend of ripe mango, yogurt and a touch of honey.",
     price: 9,
-    image: "/public/drinks/mango-smoothie.jpg",
+    image: "/drinks/mango-smoothie.jpg",
     tags: ["Vegetarian"],
     allergens: ["Milk"],
     prepTime: 5,
@@ -624,7 +624,7 @@ export const dishes = [
     description:
       "Fresh watermelon juice with lime and mint, served over ice.",
     price: 7,
-    image: "/public/drinks/watermelon-juice.jpg",
+    image: "/drinks/watermelon-juice.jpg",
     tags: ["Vegan", "Refreshing"],
     allergens: [],
     prepTime: 5,
@@ -640,7 +640,7 @@ export const dishes = [
   description:
     "Chilled espresso blended with fresh milk, poured over ice, and finished with a smooth caramel drizzle.",
   price: 5.50,
-  image: "/public/drinks/iced-caramel-latte.jpg",
+  image: "/drinks/iced-caramel-latte.jpg",
   tags: ["Coffee", "Cold", "Popular"],
   allergens: ["Milk"],
   prepTime: 5,

@@ -7,7 +7,7 @@ export const restaurant = {
   currency: "USD",
   currencySymbol: "$",
 
-  coverImage: "/public/cover.png",
+  coverImage: "/cover.png",
   logo: "/images/restaurant/logo.svg",
 
   openingHours: {

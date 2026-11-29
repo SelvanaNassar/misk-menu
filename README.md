@@ -5,6 +5,10 @@ A modern digital dining menu designed to bring together elegant visual design, i
 **MISK** is a QR-based digital menu concept built with React. 
 It aims to transform the traditional restaurant menu into a visually rich, interactive experience that customers can access directly from their mobile devices.
 
+[Live Demo](https://misk-menu.vercel.app/) | [GitHub Repository](https://github.com/SelvanaNassar/misk-menu)
+
+> **Note:** Menu items, descriptions, prices, and other restaurant-related data are illustrative and intended for demonstration purposes.
+
 > **Project Status: In Development**  
 > The project is actively being developed, some features are implemented, while others are planned and will be introduced in upcoming development stages.
 
@@ -18,6 +22,8 @@ The visual direction combines contemporary luxury with warm, natural tones, refi
 
 The goal is to create a menu that feels like an extension of the restaurant's identity rather than a conventional list of dishes.
 
+---
+
 ## ✨ Current Features
 
 The following features have been implemented so far:
@@ -30,6 +36,8 @@ The following features have been implemented so far:
 - **Quantity Selection:** Users can adjust the quantity of a selected dish within the details modal.
 - **Visual Brand Identity:** A consistent design system featuring custom colors, typography, and refined visual details.
 
+---
+
 ## 🛠️ Tech Stack
 
 - React
@@ -38,6 +46,8 @@ The following features have been implemented so far:
 - Tailwind CSS
 - HTML5
 - CSS3
+
+---
 
 ## 🎨 Design Direction
 
@@ -49,35 +59,53 @@ MISK follows an **Editorial Luxury** visual direction, built around:
 - Cinematic food imagery and carefully composed visual layouts.
 - Subtle transitions and interactive details.
 
+---
+
 ## 📂 Project Structure
 
 The project follows a component-based architecture to keep the code organized, reusable, and maintainable.
 
 ```text
 
-src/
-├── components/
-│   ├── layout/
-│   │   ├── Header.jsx
-│   │   └── Footer.jsx
-│   ├── menu/
-│   │   ├── MenuHero.jsx
-│   │   ├── CategoryFilter.jsx
-│   │   ├── MenuGrid.jsx
-│   │   ├── DishCard.jsx
-│   │   └── DishDetails.jsx
-│   └── cart/
-├── context/
-├── data/
-│   ├── categories.js
-│   ├── dishes.js
-│   └── restaurant.js
-├── hooks/
-├── pages/
-│   └── MenuPage.jsx
-└── utils/
+├── src/
+│   ├── components/
+│       ├── layout/
+│       │   ├── Header.jsx
+│       │   └── Footer.jsx
+│       ├── menu/
+│       │   ├── MenuHero.jsx
+│       │   ├── CategoryFilter.jsx
+│       │   ├── MenuGrid.jsx
+│       │   ├── DishCard.jsx
+│       │   └── DishDetails.jsx
+│       └── cart/
+│   ├── context/
+│   ├── data/
+│       ├── categories.js
+│       ├── dishes.js
+│       └── restaurant.js
+│   ├── hooks/
+│   ├── pages/
+│       └── MenuPage.jsx
+│   ├── utils/
+│   ├── App.jsx
+│   └── index.css
+├── public/
+│   ├── desserts/
+│   ├── drinks/
+│   ├── grills/
+│   ├── main-courses/
+│   ├── pasta-risotto/
+│   ├── salads/
+│   ├── soups/
+│   ├── starters/
+│   └── cover.png
+├── index.html
+└── README.md
 
 ```
+
+---
 
 ## 🚀 What's Next?
 
@@ -88,7 +116,9 @@ MISK is still under active development. The next development stages include:
 - **Cart Integration:** Connecting the header cart button and dish details modal to the cart functionality.
 - **UI Refinements:** Improving responsive behavior, accessibility, interactions, and overall visual consistency.
 - **Final Testing:** Testing the complete experience across mobile and desktop devices.
-- **Deployment:** Publishing the finished project online.
+- **Deployment & Production Testing:** Verifying the deployed application and ensuring consistent behavior across devices.
+
+---
 
 ## ⚙️ Getting Started
 
@@ -120,6 +150,8 @@ npm run dev
 
 Open the local URL provided by Vite in your browser.
 
+---
+
 ## 💡 Project Purpose
 
 MISK is a personal frontend development concept project focused on exploring modern UI design, component architecture, data-driven rendering, and interactive user experiences.
@@ -144,9 +176,7 @@ Email: [selvananassar@gmail.com](mailto:selvananassar@gmail.com)
 
 Food photographs used in MISK are sourced from **Pexels** and credited to their respective creators.
 
-The following images are credited to their respective creators. Each link points to the original Pexels-hosted image.
-
-| Photographer / Creator | Image Source |
+| Photographer / Creator | Image File |
 |---|---|
 | Shameel Mukkath | [Photo 11009208](https://images.pexels.com/photos/11009208/pexels-photo-11009208.jpeg) |
 | Lucas Palito | [Photo 22222979](https://images.pexels.com/photos/22222979/pexels-photo-22222979.jpeg) |
