@@ -97,7 +97,7 @@ To run the project locally:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/SelvanaNassar/Misk-digital-menu
+git clone https://github.com/SelvanaNassar/misk-menu
 ```
 
 2. Navigate to the project directory:
