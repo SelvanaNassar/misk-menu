@@ -1,66 +1,63 @@
-
 export default function Header({ onCartClick, cartCount = 0 }) {
+
   return (
-    <header className="absolute inset-x-0 top-0 z-20">
+
+    <header className="absolute inset-x-0 top-0 z-30">
+
       <div className="container-custom">
-        <div className="flex min-h-[88px] items-center justify-between border-b border-white/20">
 
-          {/* Brand */}
-          <a
-            href="#top"
-            aria-label="MISK - Back to top"
-            className="group flex flex-col"
+        <nav className="flex items-center justify-between border-b border-ivory/20 py-5">
+
+          <a href="#top"
+             className="font-display text-3xl font-semibold tracking-wide text-ivory"
           >
-            <span className="font-display text-3xl font-semibold leading-none tracking-wide text-ivory transition-colors duration-300 group-hover:text-champagne">
-              MISK<span className="text-champagne">.</span>
-            </span>
-
-            <span className="mt-1.5 text-[8px] font-medium uppercase tracking-[0.3em] text-ivory/70">
-              Contemporary Dining
-            </span>
+            MISK
+            <span className="ml-1 text-gold">.</span>
           </a>
 
-          {/* Brand Signature */}
-          <div className="hidden items-center gap-3 md:flex">
-            <span className="h-px w-8 bg-champagne/80" />
+          <div className="hidden items-center gap-8 md:flex">
+            
+            <a href="#top"
+               className="text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne"
+            >
+              Home
+            </a>
 
-            <span className="text-[9px] font-medium uppercase tracking-[0.25em] text-ivory/80">
-              A Modern Dining Experience
-            </span>
+            <a href="#menu"
+               className="text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne"
+            >
+              Menu
+            </a>
 
-            <span className="h-px w-8 bg-champagne/80" />
+            <a href="#footer"
+               className="text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne"
+            >
+              Contact
+            </a>
+
           </div>
 
-          {/* Cart Button */}
-          <button
-            type="button"
-            onClick={() => onCartClick?.()}
-            aria-label={`Open your order, ${cartCount} items`}
-            className="group relative flex h-11 w-11 items-center justify-center rounded-full border border-white/30 text-ivory transition-all duration-300 hover:border-champagne hover:bg-white/10"
+          <button type="button"
+                  onClick={() => { onCartClick?.();}}
+                  className="group relative flex items-center gap-3 text-ivory transition-colors hover:text-champagne"
           >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="19"
-              height="19"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              className="transition-transform duration-300 group-hover:-translate-y-0.5"
-            >
-              <path d="M5 8h14l1 12H4L5 8Z" />
-              <path d="M9 8V6a3 3 0 0 1 6 0v2" />
-            </svg>
 
-            <span className="absolute -right-1 -top-1 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-champagne px-1 text-[9px] font-bold text-espresso">
+            <span className="text-xs uppercase tracking-[0.2em]">
+              Your Order
+            </span>
+
+            <span className="flex h-8 min-w-8 items-center justify-center rounded-full border border-gold/60 px-2 text-xs text-champagne transition-colors group-hover:bg-gold/10">
               {cartCount}
             </span>
+
           </button>
 
-        </div>
+        </nav>
+
       </div>
+
     </header>
+
   );
+  
 }
