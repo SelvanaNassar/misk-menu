@@ -1,10 +1,13 @@
-
 import sharp from "sharp";
+
 import path from "node:path";
+
 import { fileURLToPath } from "node:url";
+
 import { mkdir, readdir, stat } from "node:fs/promises";
 
 const __filename = fileURLToPath(import.meta.url);
+
 const __dirname = path.dirname(__filename);
 
 const projectRoot = path.resolve(__dirname, "..");
@@ -28,6 +31,7 @@ const totals = {
 };
 
 async function findImages(directory) {
+
   const entries = await readdir(directory, {
     withFileTypes: true,
   });
@@ -35,6 +39,7 @@ async function findImages(directory) {
   const images = [];
 
   for (const entry of entries) {
+
     const fullPath = path.join(directory, entry.name);
 
     if (entry.isDirectory()) {
@@ -45,16 +50,21 @@ async function findImages(directory) {
     if (/\.(jpg|jpeg|png)$/i.test(entry.name)) {
       images.push(fullPath);
     }
+
   }
 
   return images;
+
 }
 
 async function convertImage(inputPath, relativePath, widths) {
+
   const metadata = await sharp(inputPath).metadata();
+
   const originalStats = await stat(inputPath);
 
   const relativeFolder = path.dirname(relativePath);
+  
   const imageName = path.parse(relativePath).name;
 
   const outputFolder = path.join(

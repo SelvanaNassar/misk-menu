@@ -37,13 +37,13 @@ export default function MenuHero({ cartCount, onCartClick }) {
           decoding="async"
           className="h-full w-full object-cover object-center"
         />
-        
+
       </picture>
 
 
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-espresso/80 via-espresso/40 to-espresso/10" />
 
-      <div className="container-custom py-20">
+      <div className="container-custom py-14 sm:py-20">
 
         <div className="max-w-2xl">
 
@@ -57,15 +57,15 @@ export default function MenuHero({ cartCount, onCartClick }) {
 
           </div>
 
-          <h1 className="font-display text-6xl font-medium leading-[0.95] text-ivory sm:text-7xl lg:text-8xl">
+          <h1 className="font-display text-5xl font-medium leading-[0.95] text-ivory sm:text-7xl lg:text-8xl">
             Our Menu
           </h1>
 
-          <p className="mt-6 max-w-md text-sm leading-7 text-ivory/85 sm:text-base">
+          <p className="mt-4 max-w-md text-xs leading-6 text-ivory/85 sm:mt-6 sm:text-base sm:leading-7">
             {restaurant.description}
           </p>
 
-          <div className="mt-10 flex items-center gap-3">
+          <div className="mt-6 flex items-center gap-3 sm:mt-10">
 
             <span className="h-1 w-1 rounded-full bg-champagne" />
 

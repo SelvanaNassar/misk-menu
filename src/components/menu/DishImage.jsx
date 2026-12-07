@@ -1,6 +1,6 @@
 export default function DishImage({ src, alt, className, sizes = "100vw", 
   loading = "lazy", fetchPriority, width, height,}) {
-    
+
   const imageBase = src.replace(/\.[^/.]+$/, "");
 
   const widths = [400, 800, 1200];
@@ -11,7 +11,9 @@ export default function DishImage({ src, alt, className, sizes = "100vw",
       .join(", ");
 
   return (
+
     <picture>
+
       <source
         type="image/avif"
         srcSet={createSrcSet("avif")}
@@ -35,6 +37,9 @@ export default function DishImage({ src, alt, className, sizes = "100vw",
         width={width}
         height={height}
       />
+
     </picture>
+
   );
+  
 }

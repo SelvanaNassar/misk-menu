@@ -55,7 +55,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="dish-details-title"
-        className="relative flex max-h-[94vh] w-full max-w-5xl flex-col overflow-hidden rounded-t-2xl bg-ivory shadow-[0_25px_80px_rgba(33,24,17,0.25)] sm:max-h-[88vh] sm:flex-row sm:rounded-xl"
+        className="relative flex max-h-[94dvh] w-full max-w-5xl flex-col overflow-hidden rounded-t-2xl bg-ivory shadow-[0_25px_80px_rgba(33,24,17,0.25)] sm:max-h-[88dvh] sm:flex-row sm:rounded-xl"
       >
         
         <button type="button"
@@ -72,7 +72,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
             alt={dish.name}
             loading="eager"
             sizes="(min-width: 640px) 46vw, 100vw"
-            className="h-full w-full object-cover"
+            className="h-full w-full object-contain sm:object-cover"
           />
 
           <div className="absolute inset-0 bg-gradient-to-t from-espresso/40 via-transparent to-transparent" />

@@ -1,5 +1,7 @@
 import { useEffect } from "react";
 
+import DishImage from "../menu/DishImage";
+
 export default function CartDrawer({ isOpen, onClose, cartItems, cartCount, 
                                      cartTotal, onIncrease, onDecrease, onRemove, 
                                      onCheckout,
@@ -112,7 +114,13 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
                   
                   <div className="h-24 w-24 shrink-0 overflow-hidden rounded-md bg-beige">
                     
-                    <img src={item.image} alt={item.name} className="h-full w-full object-cover"/>
+                    <DishImage
+                      src={item.image}
+                      alt={item.name}
+                      loading="lazy"
+                      sizes="96px"
+                      className="h-full w-full object-cover"
+                    />
                   
                   </div>
 
@@ -222,5 +230,5 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
     </div>
 
   );
-  
+
 }
