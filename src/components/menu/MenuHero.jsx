@@ -10,12 +10,36 @@ export default function MenuHero({ cartCount, onCartClick }) {
 
       <Header cartCount={cartCount} onCartClick={onCartClick}/>
 
-      <img
-        src={restaurant.coverImage}
-        alt="An elegant dining experience at MISK"
-        fetchPriority="high"
-        className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
-      />
+      
+      <picture className="absolute inset-0 -z-20 h-full w-full">
+        <source
+          type="image/avif"
+          srcSet="
+            /hero/cover-960.avif 960w,
+            /hero/cover-1920.avif 1920w
+          "
+          sizes="100vw"
+        />
+
+        <source
+          type="image/webp"
+          srcSet="
+            /hero/cover-960.webp 960w,
+            /hero/cover-1920.webp 1920w
+          "
+          sizes="100vw"
+        />
+
+        <img
+          src={restaurant.coverImage}
+          alt="An elegant dining experience at MISK"
+          fetchPriority="high"
+          decoding="async"
+          className="h-full w-full object-cover object-center"
+        />
+        
+      </picture>
+
 
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-espresso/80 via-espresso/40 to-espresso/10" />
 

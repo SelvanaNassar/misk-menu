@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 
+import DishImage from "./DishImage";
+
 export default function DishDetails({ dish, onClose, onAddToOrder, }) {
 
   const [quantity, setQuantity] = useState(1);
@@ -53,7 +55,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
         role="dialog"
         aria-modal="true"
         aria-labelledby="dish-details-title"
-        className="relative flex max-h-[94vh] w-full max-w-5xl flex-col overflow-hidden rounded-t-2xl bg-[#F6F0E6] shadow-[0_25px_80px_rgba(33,24,17,0.25)] sm:max-h-[88vh] sm:flex-row sm:rounded-xl"
+        className="relative flex max-h-[94vh] w-full max-w-5xl flex-col overflow-hidden rounded-t-2xl bg-ivory shadow-[0_25px_80px_rgba(33,24,17,0.25)] sm:max-h-[88vh] sm:flex-row sm:rounded-xl"
       >
         
         <button type="button"
@@ -65,9 +67,12 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
 
         <div className="relative h-56 shrink-0 overflow-hidden bg-beige sm:h-auto sm:w-[46%]">
 
-          <img src={dish.image}
-               alt={dish.name}
-               className="h-full w-full object-cover"
+          <DishImage
+            src={dish.image}
+            alt={dish.name}
+            loading="eager"
+            sizes="(min-width: 640px) 46vw, 100vw"
+            className="h-full w-full object-cover"
           />
 
           <div className="absolute inset-0 bg-gradient-to-t from-espresso/40 via-transparent to-transparent" />
@@ -78,7 +83,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
 
         </div>
 
-        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto bg-[#F6F0E6]">
+        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto bg-ivory">
 
           <div className="p-6 sm:p-10 lg:p-12">
 

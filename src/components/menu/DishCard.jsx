@@ -1,3 +1,5 @@
+import DishImage from "./DishImage";
+
 export default function DishCard({ dish, onSelect }) {
 
   return (
@@ -9,10 +11,12 @@ export default function DishCard({ dish, onSelect }) {
 
       <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-beige">
         
-        <img src={dish.image}
-             alt={dish.name}
-             loading="lazy"
-             className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+        <DishImage
+          src={dish.image}
+          alt={dish.name}
+          loading="lazy"
+          sizes="(min-width: 1240px) 372px, (min-width: 1024px) calc((100vw - 80px) / 3), (min-width: 640px) calc((100vw - 60px) / 2), calc(100vw - 40px)"
+          className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
         />
 
         <div className="absolute inset-0 bg-gradient-to-t from-espresso/25 via-transparent to-transparent" />
