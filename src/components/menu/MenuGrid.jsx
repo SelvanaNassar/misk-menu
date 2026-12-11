@@ -23,7 +23,11 @@ export default function MenuGrid({ selectedCategory, onDishSelect, }) {
 
     <section id="menu" className="mx-auto max-w-container px-5 pb-24 pt-16 sm:pt-20">
 
-      <div className="mb-10 flex flex-col justify-between gap-5 sm:mb-14 sm:flex-row sm:items-end">
+      <div
+        className="mb-10 flex flex-col justify-between gap-5 sm:mb-14 sm:flex-row sm:items-end"
+        data-scroll-reveal
+        data-scroll-reveal-id="menu-heading"
+      >
 
         <div>
 
@@ -62,7 +66,13 @@ export default function MenuGrid({ selectedCategory, onDishSelect, }) {
             
             {filteredDishes.map((dish) => (
 
-              <DishCard key={dish.id} dish={dish} onSelect={onDishSelect} />
+              <div
+                key={dish.id}
+                data-scroll-reveal
+                data-scroll-reveal-id={`dish-${dish.id}`}
+              >
+                <DishCard dish={dish} onSelect={onDishSelect} />
+              </div>
 
             ))}
 

@@ -10,7 +10,7 @@ export const restaurant = {
 
   currencySymbol: "$",
 
-  coverImage: "/cover.png",
+  coverImage: "/hero/cover.png",
 
   //logo: "/images/restaurant/logo.svg",
 

@@ -6,10 +6,10 @@ export default function DishCard({ dish, onSelect }) {
 
     <button type="button"
             onClick={() => onSelect(dish)}
-            className="group block w-full text-left"
+            className="group block w-full text-left transition-opacity active:opacity-90"
     >
 
-      <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-beige">
+      <div className="relative aspect-[8/8] overflow-hidden rounded-lg bg-beige">
         
         <DishImage
           src={dish.image}

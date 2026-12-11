@@ -60,19 +60,19 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
         
         <button type="button"
                 onClick={onClose}
-                className="absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-ivory/95 text-espresso shadow-md transition-colors duration-200 hover:bg-gold"
+                className="touch-target touch-target-compact absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-ivory/95 text-espresso shadow-md transition-colors duration-200 hover:bg-gold active:bg-gold"
         >
           <span className="text-2xl font-light">×</span>
         </button>
 
-        <div className="relative h-56 shrink-0 overflow-hidden bg-beige sm:h-auto sm:w-[46%]">
+        <div className="relative h-[50vh] max-h-[520px] min-h-[320px] shrink-0 overflow-hidden bg-beige sm:h-auto sm:min-h-0 sm:w-[46%]">
 
           <DishImage
             src={dish.image}
             alt={dish.name}
             loading="eager"
             sizes="(min-width: 640px) 46vw, 100vw"
-            className="h-full w-full object-contain sm:object-cover"
+            className="h-full w-full object-cover"
           />
 
           <div className="absolute inset-0 bg-gradient-to-t from-espresso/40 via-transparent to-transparent" />
@@ -227,7 +227,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
                   <button type="button"
                           onClick={() => setQuantity((current) => Math.max(1, current - 1))}
                           disabled={quantity <= 1}
-                          className="h-full w-10 text-lg text-espresso transition-colors hover:bg-sandstone disabled:opacity-30"
+                          className="touch-target touch-target-quantity h-full w-10 text-lg text-espresso transition-colors hover:bg-sandstone active:bg-sandstone disabled:opacity-30"
                   >
                     −
                   </button>
@@ -238,7 +238,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
 
                   <button type="button"
                           onClick={() => setQuantity((current) => current + 1)}
-                          className="h-full w-10 text-lg text-espresso transition-colors hover:bg-sandstone"
+                          className="touch-target touch-target-quantity h-full w-10 text-lg text-espresso transition-colors hover:bg-sandstone active:bg-sandstone"
                   >
                     +
                   </button>
@@ -250,7 +250,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
               <button type="button"
                       disabled={!dish.isAvailable || !onAddToOrder}
                       onClick={handleAddToOrder}
-                      className="flex min-h-12 flex-1 items-center justify-between gap-4 bg-espresso px-5 py-3 text-ivory transition-colors duration-300 hover:bg-walnut disabled:cursor-not-allowed disabled:opacity-40 sm:max-w-[250px]"
+                      className="flex min-h-12 flex-1 items-center justify-between gap-4 bg-espresso px-5 py-3 text-ivory transition-colors duration-300 hover:bg-walnut active:bg-walnut disabled:cursor-not-allowed disabled:opacity-40 sm:max-w-[250px]"
               >
                 <span className="text-xs font-semibold uppercase tracking-[0.15em]">
                   Add to order

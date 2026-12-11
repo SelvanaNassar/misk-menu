@@ -8,10 +8,12 @@ import CartDrawer from "../components/cart/CartDrawer";
 import Footer from "../components/layout/Footer";
 
 import useCart from "../hooks/useCart";
+import useScrollReveal from "../hooks/useScrollReveal";
 
 export default function MenuPage() {
   
   const [selectedCategory, setSelectedCategory] = useState("all");
+  const revealRootRef = useScrollReveal(selectedCategory);
 
   const [selectedDish, setSelectedDish] = useState(null);
 
@@ -69,7 +71,7 @@ export default function MenuPage() {
 
   return (
 
-    <main className="min-h-screen bg-ivory">
+    <main ref={revealRootRef} className="min-h-screen bg-ivory">
 
       <MenuHero cartCount={cartCount} onCartClick={() => setIsCartOpen(true)}/>
 

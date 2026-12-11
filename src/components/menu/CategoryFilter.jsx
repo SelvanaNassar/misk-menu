@@ -20,7 +20,11 @@ export default function CategoryFilter({ selectedCategory, onCategoryChange, }) 
 
   return (
 
-    <nav className="border-y border-border bg-ivory">
+    <nav
+      className="border-y border-border bg-ivory"
+      data-scroll-reveal
+      data-scroll-reveal-id="category-filter"
+    >
 
       <div className="mx-auto max-w-container px-5">
         
@@ -35,7 +39,7 @@ export default function CategoryFilter({ selectedCategory, onCategoryChange, }) 
               <button key={filter.id} 
                       type="button"
                       onClick={() => onCategoryChange(filter.id)}
-                      className={`relative shrink-0 pb-2 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors duration-300
+                      className={`touch-target touch-target-category relative shrink-0 pb-2 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors duration-300 active:opacity-70
                                   ${isActive
                                       ? "text-espresso"
                                       : "text-text-muted hover:text-walnut"

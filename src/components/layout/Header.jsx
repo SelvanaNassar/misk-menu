@@ -18,19 +18,19 @@ export default function Header({ onCartClick, cartCount = 0 }) {
           <div className="hidden items-center gap-8 md:flex">
             
             <a href="#top"
-               className="text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne"
+               className="touch-target touch-target-text text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne active:text-champagne"
             >
               Home
             </a>
 
             <a href="#menu"
-               className="text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne"
+               className="touch-target touch-target-text text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne active:text-champagne"
             >
               Menu
             </a>
 
             <a href="#footer"
-               className="text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne"
+               className="touch-target touch-target-text text-xs uppercase tracking-[0.2em] text-ivory/80 transition-colors hover:text-champagne active:text-champagne"
             >
               Contact
             </a>
@@ -39,7 +39,7 @@ export default function Header({ onCartClick, cartCount = 0 }) {
 
           <button type="button"
                   onClick={() => { onCartClick?.();}}
-                  className="group relative flex items-center gap-3 text-ivory transition-colors hover:text-champagne"
+                  className="touch-target group relative flex items-center gap-3 text-ivory transition-colors hover:text-champagne active:text-champagne"
           >
 
             <span className="text-xs uppercase tracking-[0.2em]">

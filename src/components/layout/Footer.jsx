@@ -4,7 +4,12 @@ export default function Footer() {
 
   return (
 
-    <footer id="footer" className="bg-espresso text-ivory">
+    <footer
+      id="footer"
+      className="bg-espresso text-ivory"
+      data-scroll-reveal
+      data-scroll-reveal-id="footer"
+    >
 
       <div className="mx-auto max-w-container px-5 pt-16 sm:pt-20 lg:pt-24">
 
@@ -40,7 +45,7 @@ export default function Footer() {
 
               <li>
 
-                <a href="#top" className="transition-colors hover:text-champagne">
+                <a href="#top" className="transition-colors hover:text-champagne active:text-champagne">
                   Home
                 </a>
 
@@ -48,7 +53,7 @@ export default function Footer() {
 
               <li>
 
-                <a href="#menu" className="transition-colors hover:text-champagne">
+                <a href="#menu" className="transition-colors hover:text-champagne active:text-champagne">
                   Our Menu
                 </a>
 
@@ -56,7 +61,7 @@ export default function Footer() {
 
               <li>
 
-                <a href="#top" className="transition-colors hover:text-champagne">
+                <a href="#top" className="transition-colors hover:text-champagne active:text-champagne">
                   Back to Top
                 </a>
 
@@ -118,7 +123,7 @@ export default function Footer() {
               Discover our menu and let us make your next dining experience memorable.
             </p>
 
-            <a href="#menu" className="mt-6 inline-flex items-center gap-3 border-b border-gold/60 pb-2 text-xs font-semibold uppercase tracking-[0.16em] text-champagne transition-colors hover:border-champagne hover:text-ivory">
+            <a href="#menu" className="touch-target touch-target-text mt-6 inline-flex items-center gap-3 border-b border-gold/60 pb-2 text-xs font-semibold uppercase tracking-[0.16em] text-champagne transition-colors hover:border-champagne hover:text-ivory active:text-ivory">
               Explore Our Menu
               <span aria-hidden="true">↗</span>
             </a>
@@ -137,7 +142,7 @@ export default function Footer() {
             A Digital Dining Experience · Concept Project
           </p>
 
-          <a href="#top" className="text-[10px] uppercase tracking-[0.18em] text-champagne transition-colors hover:text-ivory">
+          <a href="#top" className="touch-target touch-target-text text-[10px] uppercase tracking-[0.18em] text-champagne transition-colors hover:text-ivory active:text-ivory">
             Back to Top ↑
           </a>
 

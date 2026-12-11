@@ -57,11 +57,11 @@ export default function MenuHero({ cartCount, onCartClick }) {
 
           </div>
 
-          <h1 className="font-display text-5xl font-medium leading-[0.95] text-ivory sm:text-7xl lg:text-8xl">
+          <h1 className="hero-title-entrance font-display text-5xl font-medium leading-[0.95] text-ivory sm:text-7xl lg:text-8xl">
             Our Menu
           </h1>
 
-          <p className="mt-4 max-w-md text-xs leading-6 text-ivory/85 sm:mt-6 sm:text-base sm:leading-7">
+          <p className="hero-description-entrance mt-4 max-w-md text-xs leading-6 text-ivory/85 sm:mt-6 sm:text-base sm:leading-7">
             {restaurant.description}
           </p>
 

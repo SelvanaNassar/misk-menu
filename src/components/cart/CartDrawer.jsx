@@ -68,7 +68,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
 
           <button type="button"
                   onClick={onClose}
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-border text-espresso transition-colors hover:bg-beige"
+                  className="touch-target touch-target-compact flex h-10 w-10 items-center justify-center rounded-full border border-border text-espresso transition-colors hover:bg-beige active:bg-beige"
           >
             <span className="text-xl">×</span>
           </button>
@@ -95,7 +95,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
 
               <button type="button"
                       onClick={onClose}
-                      className="mt-8 border-b border-gold pb-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-walnut transition-colors hover:text-gold"
+                      className="touch-target mt-8 border-b border-gold pb-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-walnut transition-colors hover:text-gold active:text-gold"
               >
                 Explore the menu
               </button>
@@ -142,7 +142,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
 
                       <button type="button"
                               onClick={() => onRemove(item.id)}
-                              className="text-xs text-text-muted transition-colors hover:text-terracotta"
+                              className="touch-target touch-target-text text-xs text-text-muted transition-colors hover:text-terracotta active:text-terracotta"
                       >
                         Remove
                       </button>
@@ -155,7 +155,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
                         
                         <button type="button"
                                 onClick={() => onDecrease(item.id)}
-                                className="h-8 w-8 text-espresso transition-colors hover:bg-beige"
+                                className="touch-target h-8 w-8 text-espresso transition-colors hover:bg-beige active:bg-beige"
                         >
                           −
                         </button>
@@ -166,7 +166,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
 
                         <button type="button"
                                 onClick={() => onIncrease(item.id)}
-                                className="h-8 w-8 text-espresso transition-colors hover:bg-beige"
+                                className="touch-target h-8 w-8 text-espresso transition-colors hover:bg-beige active:bg-beige"
                         >
                           +
                         </button>
@@ -213,7 +213,7 @@ export default function CartDrawer({ isOpen, onClose, cartItems, cartCount,
 
             <button type="button"
                     onClick={onCheckout}
-                    className="flex w-full items-center justify-center gap-3 bg-espresso px-6 py-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-ivory transition-colors duration-300 hover:bg-walnut"
+                    className="flex w-full items-center justify-center gap-3 bg-espresso px-6 py-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-ivory transition-colors duration-300 hover:bg-walnut active:bg-walnut"
             >
               Continue to WhatsApp
 
