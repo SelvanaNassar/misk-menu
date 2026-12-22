@@ -1,40 +1,41 @@
-# MISK — Digital Restaurant Menu
+# MISK — Digital Dining Experience
 
-A modern digital dining menu designed to bring together elegant visual design, intuitive navigation, and an engaging browsing experience.
+A thoughtfully designed digital restaurant menu that brings together refined visual design, intuitive navigation, and seamless interactions.
 
-**MISK** is a QR-based digital menu concept built with React. 
-It aims to transform the traditional restaurant menu into a visually rich, interactive experience that customers can access directly from their mobile devices.
+**MISK** is a QR-based digital menu concept built with React, designed to transform the traditional restaurant menu into an engaging digital dining experience.
 
-[Live Demo](https://misk-menu.vercel.app/) | [GitHub Repository](https://github.com/SelvanaNassar/misk-menu)
+From discovering dishes and exploring their details to building an order and continuing through WhatsApp, every interaction is designed to feel simple, intuitive, and visually cohesive.
 
-> **Note:** Menu items, descriptions, prices, and other restaurant-related data are illustrative and intended for demonstration purposes.
+**[Live Demo](https://misk-menu.vercel.app/)** | **[GitHub Repository](https://github.com/SelvanaNassar/misk-menu)**
 
-> **Project Status: In Development**  
-> The project is actively being developed, some features are implemented, while others are planned and will be introduced in upcoming development stages.
+> **Note:** MISK is an independent concept project. Menu items, descriptions, prices, restaurant information, and ordering data are illustrative and intended for demonstration purposes. It is not affiliated with an actual restaurant.
 
 ---
 
-## 🎯 Overview
+## 🎯 Project Overview
 
-MISK explores how thoughtful frontend development and editorial-inspired design can create a distinctive digital dining experience.
+MISK explores how thoughtful frontend development and editorial-inspired design can turn an everyday restaurant menu into a more engaging digital experience.
 
 The visual direction combines contemporary luxury with warm, natural tones, refined typography, cinematic food photography, and carefully structured layouts.
 
-The goal is to create a menu that feels like an extension of the restaurant's identity rather than a conventional list of dishes.
+Rather than presenting dishes as a conventional list, MISK aims to make browsing, discovering, and selecting dishes an enjoyable part of the dining experience.
 
 ---
 
-## ✨ Current Features
+## ✨ Features
 
-The following features have been implemented so far:
+The core experience has been implemented and is available in the live demo.
 
-- **Editorial Hero Section:** A visually immersive introduction with custom art direction and a distinctive brand identity.
-- **Category Navigation:** Interactive category filters that allow users to browse menu sections.
+- **Editorial Hero Section:** An immersive introduction with custom art direction and a distinctive visual identity.
+- **Interactive Category Navigation:** Browse menu sections through horizontally scrollable category filters.
 - **Dynamic Menu Display:** Dishes are rendered dynamically from structured data.
-- **Responsive Dish Grid:** A responsive layout designed to adapt to different screen sizes.
-- **Dish Details Modal:** An interactive modal displaying dish descriptions, prices, preparation time, availability, tags, and allergen information.
-- **Quantity Selection:** Users can adjust the quantity of a selected dish within the details modal.
-- **Visual Brand Identity:** A consistent design system featuring custom colors, typography, and refined visual details.
+- **Responsive Dish Grid:** Adaptive layouts designed for mobile, tablet, and desktop screens.
+- **Dish Details Modal:** Explore dish descriptions, prices, preparation times, availability, tags, and allergen information.
+- **Quantity Selection:** Adjust dish quantities before adding them to the cart.
+- **Shopping Cart:** Add dishes, update quantities, remove items, and review the order summary through an interactive cart drawer.
+- **WhatsApp Ordering:** Prepare an order message containing selected dishes, quantities, and prices, then continue the ordering flow through WhatsApp.
+- **Optimized Food Images:** Responsive image delivery using modern formats and multiple image sizes.
+- **Responsive Interactions:** Touch-friendly controls and interaction feedback across screen sizes.
 
 ---
 
@@ -46,6 +47,11 @@ The following features have been implemented so far:
 - Tailwind CSS
 - HTML5
 - CSS3
+- React Hooks
+- Context API
+- Custom Hooks
+- Git & GitHub
+- Vercel
 
 ---
 
@@ -58,6 +64,33 @@ MISK follows an **Editorial Luxury** visual direction, built around:
 - DM Sans for clean and readable interface typography.
 - Cinematic food imagery and carefully composed visual layouts.
 - Subtle transitions and interactive details.
+- A consistent visual language across the menu, dish details, and shopping cart.
+
+The goal is to create an experience that feels like an extension of a restaurant's identity rather than a conventional digital menu.
+
+---
+
+## 🧩 Development Approach
+
+The project follows a component-based architecture with a focus on:
+
+- Reusable and maintainable React components.
+- Data-driven rendering of menu categories and dishes.
+- Separation of UI components, application logic, and data.
+- Shared cart state management.
+- Custom hooks for reusable behavior.
+- Responsive layouts and touch-friendly interactions.
+- Performance-conscious image optimization.
+
+---
+
+## 🚀 Project Status
+
+**Core features implemented — ongoing refinements.**
+
+The main digital menu experience, interactive dish details, shopping cart, and WhatsApp ordering flow are implemented and deployed.
+
+Further refinements may include accessibility improvements, additional interaction polish, and continued cross-device testing.
 
 ---
 
@@ -73,21 +106,23 @@ The project follows a component-based architecture to keep the code organized, r
 │       │   ├── Header.jsx
 │       │   └── Footer.jsx
 │       ├── menu/
+│       │   ├── DishImage.jsx
 │       │   ├── MenuHero.jsx
 │       │   ├── CategoryFilter.jsx
 │       │   ├── MenuGrid.jsx
 │       │   ├── DishCard.jsx
 │       │   └── DishDetails.jsx
 │       └── cart/
-│   ├── context/
+│           └── CartDrawer.jsx
 │   ├── data/
 │       ├── categories.js
 │       ├── dishes.js
 │       └── restaurant.js
 │   ├── hooks/
+│       ├── useCart.js
+│       └── useScrollReveal.js
 │   ├── pages/
 │       └── MenuPage.jsx
-│   ├── utils/
 │   ├── App.jsx
 │   └── index.css
 ├── public/
@@ -99,26 +134,11 @@ The project follows a component-based architecture to keep the code organized, r
 │   ├── salads/
 │   ├── soups/
 │   ├── starters/
-│   └── cover.png
+│   └── hero/
 ├── index.html
 └── README.md
 
 ```
-
----
-
-## 🚀 What's Next?
-
-MISK is still under active development. The next development stages include:
-
-- **Shopping Cart:** Implementing cart state management, adding and removing items, and updating quantities.
-- **Cart Interface:** Building an elegant cart drawer with an order summary.
-- **Cart Integration:** Connecting the header cart button and dish details modal to the cart functionality.
-- **UI Refinements:** Improving responsive behavior, accessibility, interactions, and overall visual consistency.
-- **Final Testing:** Testing the complete experience across mobile and desktop devices.
-- **Deployment & Production Testing:** Verifying the deployed application and ensuring consistent behavior across devices.
-
----
 
 ## ⚙️ Getting Started
 
@@ -127,7 +147,7 @@ To run the project locally:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/SelvanaNassar/misk-menu
+git clone https://github.com/SelvanaNassar/misk-menu.git
 ```
 
 2. Navigate to the project directory:
@@ -154,21 +174,22 @@ Open the local URL provided by Vite in your browser.
 
 ## 💡 Project Purpose
 
-MISK is a personal frontend development concept project focused on exploring modern UI design, component architecture, data-driven rendering, and interactive user experiences.
+MISK is an independent frontend development concept project focused on exploring how design and technology can improve familiar everyday experiences.
 
-It is an ongoing project, and its features and design will continue to evolve throughout development.
+It demonstrates practical application of React, component architecture, state management, responsive UI development, and interactive user experience design.
+
+The project also explores the relationship between visual identity and usability, showing how attention to detail can make a functional interface feel more engaging and memorable.
 
 ---
 
 ## 👩‍💻 Author
 
-ENG. Selvana Nassar
+**ENG. Selvana Nassar**  
+Frontend Developer
 
-GitHub: [SelvanaNassar](https://github.com/SelvanaNassar)
-
-LinkedIn: [Selvana Nassar](https://www.linkedin.com/in/selvana-nassar-a83538216)
-
-Email: [selvananassar@gmail.com](mailto:selvananassar@gmail.com)
+- **GitHub:** [SelvanaNassar](https://github.com/SelvanaNassar)
+- **LinkedIn:** [Selvana Nassar](https://www.linkedin.com/in/selvana-nassar-a83538216)
+- **Email:** [selvananassar@gmail.com](mailto:selvananassar@gmail.com)
 
 ---
 
@@ -221,4 +242,7 @@ Food photographs used in MISK are sourced from **Pexels** and credited to their 
 
 All images are credited to their respective creators and remain subject to the applicable Pexels license.
 
-MISK is a personal frontend development concept project and is not affiliated with Pexels or the photographers.
+MISK is an independent frontend development concept project and is not affiliated with Pexels or the photographers.
+
+
+
