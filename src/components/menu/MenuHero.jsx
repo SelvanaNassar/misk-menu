@@ -49,9 +49,9 @@ export default function MenuHero({ cartCount, onCartClick }) {
 
           <div className="mb-6 flex items-center gap-4">
 
-            <span className="h-px w-10 bg-champagne" />
+            <span className="h-px w-4 md:w-10 bg-champagne" />
 
-            <p className="text-[10px] font-semibold uppercase tracking-[0.35em] text-champagne sm:text-xs">
+            <p className="text-[10px] font-semibold uppercase tracking-[0.25em] md:tracking-[0.35em] text-champagne sm:text-xs">
               {restaurant.tagline}
             </p>
 
@@ -61,7 +61,7 @@ export default function MenuHero({ cartCount, onCartClick }) {
             Our Menu
           </h1>
 
-          <p className="hero-description-entrance mt-4 max-w-md text-xs leading-6 text-ivory/85 sm:mt-6 sm:text-base sm:leading-7">
+          <p className="hero-description-entrance mt-4 md:max-w-md text-xs md:text-base leading-6 text-ivory/85 sm:mt-6 sm:leading-7">
             {restaurant.description}
           </p>
 
@@ -69,7 +69,7 @@ export default function MenuHero({ cartCount, onCartClick }) {
 
             <span className="h-1 w-1 rounded-full bg-champagne" />
 
-            <span className="text-[10px] uppercase tracking-[0.25em] text-ivory/70">
+            <span className="max-w-[12rem] text-[10px] uppercase tracking-[0.25em] text-ivory/70">
               Thoughtfully crafted, beautifully served
             </span>
 

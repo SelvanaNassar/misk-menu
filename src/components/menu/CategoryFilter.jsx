@@ -28,7 +28,7 @@ export default function CategoryFilter({ selectedCategory, onCategoryChange, }) 
 
       <div className="mx-auto max-w-container px-5">
         
-        <div className="flex items-center justify-around gap-8 overflow-x-auto py-5">
+        <div className="category-scrollbar flex items-center justify-around gap-8 overflow-x-auto py-5">
 
           {filters.map((filter) => {
 

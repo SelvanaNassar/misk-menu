@@ -60,13 +60,13 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
         
         <button type="button"
                 onClick={onClose}
-                className="touch-target touch-target-compact absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-ivory/95 text-espresso shadow-md transition-colors duration-200 hover:bg-gold active:bg-gold"
+                className="touch-target touch-target-compact absolute -right-6 md:-right-11 top-4 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-ivory/95 text-espresso shadow-md transition-colors duration-200 hover:bg-gold active:bg-gold"
         >
           <span className="text-2xl font-light">×</span>
         </button>
 
-        <div className="relative h-[50vh] max-h-[520px] min-h-[320px] shrink-0 overflow-hidden bg-beige sm:h-auto sm:min-h-0 sm:w-[46%]">
-
+        <div className="relative md:h-[50vh] max-h-[520px] min-h-[320px] shrink-0 overflow-hidden bg-beige h-auto sm:min-h-0 sm:w-[46%]">
+          
           <DishImage
             src={dish.image}
             alt={dish.name}

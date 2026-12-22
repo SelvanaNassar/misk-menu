@@ -13,7 +13,7 @@ export default function Footer() {
 
       <div className="mx-auto max-w-container px-5 pt-16 sm:pt-20 lg:pt-24">
 
-        <div className="grid grid-cols-1 gap-12 border-b border-ivory/10 pb-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_0.8fr_1fr_1.2fr] lg:gap-10">
+        <div className="grid grid-cols-1 gap-12 text-center md:text-left border-b border-ivory/10 pb-14 lg:grid-cols-[1.5fr_0.8fr_1fr_1.2fr] lg:gap-10">
 
           <div className="max-w-sm">
 
