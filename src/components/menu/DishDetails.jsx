@@ -65,7 +65,7 @@ export default function DishDetails({ dish, onClose, onAddToOrder, }) {
           <span className="text-2xl font-light">×</span>
         </button>
 
-        <div className="relative h-[32vh] min-h-[200px] max-h-[280px] shrink-0 overflow-hidden bg-beige sm:h-auto sm:min-h-0 sm:max-h-none sm:w-[46%] md:h-[50vh]">
+        <div className="relative h-[40vh] min-h-[200px] max-h-[280px] shrink-0 overflow-hidden bg-beige sm:h-auto sm:min-h-0 sm:max-h-none sm:w-[46%] md:h-[85vh]">
           
           <DishImage
             src={dish.image}

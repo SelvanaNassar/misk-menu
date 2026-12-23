@@ -69,7 +69,7 @@ export default function MenuHero({ cartCount, onCartClick }) {
 
             <span className="h-1 w-1 rounded-full bg-champagne" />
 
-            <span className="max-w-[12rem] text-[10px] uppercase tracking-[0.25em] text-ivory/70">
+            <span className="max-w-[12rem] md:max-w-md text-[8px] md:text-[12px] uppercase tracking-[0.25em] text-ivory/70">
               Thoughtfully crafted, beautifully served
             </span>
 
